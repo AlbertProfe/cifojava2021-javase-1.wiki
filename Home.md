@@ -117,11 +117,11 @@ just empty classes to implement, so to-do: AccountDeleting.java and AccountUpdat
 
 we define our **init** as a kind of controller that tells us what to execute and most important, the order of execution (sync):
 
-`public class Init {
-	// scope #1
-	public static void main(String[] args) {
+`public class Init {`
+	`// scope #1`
+	`public static void main(String[] args) {`
 
-		// scope #2
+		`// scope #2
 		Scanner reader = new Scanner(System.in);
 		
 		System.out.println("Type user (name and surname) to create Account ...");
@@ -147,11 +147,11 @@ we define our **init** as a kind of controller that tells us what to execute and
 		
 		System.out.println("\nBye bye my friend...");
 		reader.close();
-	}
+	}`
 
 	
 
-}`
+`}`
 
 and we add a new functionality so we need a new class: **login.java**
 
@@ -180,7 +180,9 @@ we implement delete class
 
 ### WordsOpertations8
 
-we migrate from `String` **account** (user, email and password) to `ArrayList<String>` **account**
+we migrate from `String` **account** (toString with _user_, _email_ and _password_ strings)
+
+to `ArrayList<String>` **account** (arryList wiht four positions, 0, 1, 2 and 3 with _name&surname_, _user_, _email_, _password_)
 
 we need to change some classes:
 
