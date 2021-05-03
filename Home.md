@@ -111,7 +111,7 @@ create serveral classes to order emailManagement functionality:
 >  * Init.java
 >  * Utils.java
 
-just empty classes to implement, so to-do
+just empty classes to implement, so to-do: AccountDeleting.java and AccountUpdating.java
 
 ### WordsOpertations4
 
