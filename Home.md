@@ -111,6 +111,8 @@ create serveral classes to order emailManagement functionality:
 >  * Init.java
 >  * Utils.java
 
+just empty classes to implement, so to-do
+
 ### WordsOpertations4
 
 we define our **init** as a kind of controller that tells us what to execute and most important, the order of execution (sync):
