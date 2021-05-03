@@ -6,6 +6,7 @@ just few exercises of strings: class operations and editing (subString, indexOf,
 
 ### WordsOpertations2
 
+
 refactor WordsOperations to emailManagement
 
 ### WordsOpertations3
