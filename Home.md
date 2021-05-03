@@ -10,7 +10,8 @@ refactor WordsOperations to emailManagement
 
 ### WordsOpertations3
 
-create serveral classes to order emailManagement functinality:
+create serveral classes to order emailManagement functionality:
+
 >  * AccountCreation.java
 >  * AccountDeleting.java
 >  * AccountManagment.java
@@ -20,7 +21,7 @@ create serveral classes to order emailManagement functinality:
 
 ### WordsOpertations4
 
-we define our inint as a kind of controller:
+we define our **init** as a kind of controller that tells us what to execute and most important, the order of execution (sync):
 
 `public class Init {
 	// scope #1
@@ -60,19 +61,28 @@ we define our inint as a kind of controller:
 
 ### WordsOpertations5
 
+we implement login class and methods:
+
+`String user = Utils.fromStringToUser (account);`
+`String password = Utils.fromStringToPassword (account);`
 
 ### WordsOpertations6
 
+we implement update class
 
 ### WordsOpertations7
 
+we implement delete class
 
 ### WordsOpertations8
 
+we migrate from `String` **account** (user, email and password) to `ArrayList<String>` **account**
+
+we need to change some classes:
 
 ### WordsOpertations9
 
-
+final writing, comments and create Controller class in order to clean Init class
 
 
 
