@@ -104,10 +104,10 @@ refactor WordsOperations to emailManagement
 
 create serveral classes to order emailManagement functionality:
 
->  * AccountCreation.java
->  * AccountDeleting.java
->  * AccountManagment.java
->  * AccountUpdating.java
+>  * AccountCreation.java 
+>  * AccountDeleting.java (to-do)
+>  * AccountManagment.java 
+>  * AccountUpdating.java (to-do)
 >  * Init.java
 >  * Utils.java
 
@@ -152,6 +152,16 @@ we define our **init** as a kind of controller that tells us what to execute and
 	
 
 }`
+
+and we add a new functionality so we need a new class: **login.java**
+
+>  * AccountCreation.java
+>  * AccountDeleting.java (to-do)
+>  * AccountManagment.java
+>  * AccountUpdating.java (to-do)
+>  * Init.java
+>  * Login.java (to-do)
+>  * Utils.java
 
 ### WordsOpertations5
 
